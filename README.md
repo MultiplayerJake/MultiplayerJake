@@ -1,4 +1,4 @@
-# Hi there. <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px">
+# Hi. <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px">
 
 - I’m currently working on a Godot game and on my skills with AI.
 - I’m currently studying at ITG in the Czech Republic.
