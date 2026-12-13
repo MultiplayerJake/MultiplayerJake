@@ -1,8 +1,8 @@
-# Hi. <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px">
+# Hi, I’m Jake. <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px">
+I like building websites, building games, and learning about AI.
 
 - I’m currently working on a Godot game and on my skills with AI.
-- I’m currently studying at ITG in the Czech Republic.
-- I’m building websites and sometimes games.
+- Student at [ITG](https://www.itg.cz/) in the Czech Republic.
 - My favorite project is [Lunar Lander](https://github.com/MultiplayerJake/LunarLander)
 - I built a working YouTube video downloader. Check it out [here](https://github.com/MultiplayerJake/Youtube_videos_downloader)
 - I made a Godot game at Haven Hackclub. You can find it [here](https://github.com/MultiplayerJake/GameJame-Crow-Smash)
